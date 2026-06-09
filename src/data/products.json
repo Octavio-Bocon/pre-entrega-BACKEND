@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "Teclado",
+    "description": "Mecanico",
+    "code": "TEC001",
+    "price": 12000,
+    "status": true,
+    "stock": 10,
+    "category": "Perifericos",
+    "thumbnails": []
+  },
+  {
+    "id": 2,
+    "title": "Teclado",
+    "description": "Mecanico",
+    "code": "TEC001",
+    "price": 12000,
+    "status": true,
+    "stock": 10,
+    "category": "Perifericos",
+    "thumbnails": []
+  },
+  {
+    "id": 3,
+    "title": "Teclado",
+    "description": "Mecanico",
+    "code": "TEC001",
+    "price": 12000,
+    "status": true,
+    "stock": 10,
+    "category": "Perifericos",
+    "thumbnails": []
+  },
+  {
+    "id": 4,
+    "title": "Teclado",
+    "description": "Mecanico",
+    "code": "TEC001",
+    "price": 12000,
+    "status": true,
+    "stock": 10,
+    "category": "Perifericos",
+    "thumbnails": []
+  }
+]
