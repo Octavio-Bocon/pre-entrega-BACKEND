@@ -1,16 +1,5 @@
 [
   {
-    "id": 1,
-    "title": "Teclado",
-    "description": "Mecanico",
-    "code": "TEC001",
-    "price": 12000,
-    "status": true,
-    "stock": 10,
-    "category": "Perifericos",
-    "thumbnails": []
-  },
-  {
     "id": 2,
     "title": "Teclado",
     "description": "Mecanico",
@@ -41,6 +30,28 @@
     "status": true,
     "stock": 10,
     "category": "Perifericos",
+    "thumbnails": []
+  },
+  {
+    "id": 5,
+    "title": "teclado ",
+    "description": "ds",
+    "code": "1",
+    "price": 12000,
+    "status": true,
+    "stock": 1,
+    "category": "W",
+    "thumbnails": []
+  },
+  {
+    "id": 6,
+    "title": "ifnsadofi",
+    "description": "sdg",
+    "code": "sg",
+    "price": 100,
+    "status": true,
+    "stock": 12,
+    "category": "ijsdoflishd",
     "thumbnails": []
   }
 ]

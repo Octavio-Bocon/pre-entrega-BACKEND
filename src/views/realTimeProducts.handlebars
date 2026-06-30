@@ -1,0 +1,44 @@
+<h1>Productos en Tiempo Real</h1>
+
+<h2>Agregar producto</h2>
+
+<form id="productForm">
+
+<input id="title" placeholder="Título" required>
+
+<input id="description" placeholder="Descripción" required>
+
+<input id="code" placeholder="Código" required>
+
+<input id="price" type="number" placeholder="Precio" required>
+
+<input id="stock" type="number" placeholder="Stock" required>
+
+<input id="category" placeholder="Categoría" required>
+
+<button>Agregar</button>
+
+</form>
+
+<hr>
+
+<h2>Eliminar producto</h2>
+
+<form id="deleteForm">
+
+<input
+id="deleteId"
+type="number"
+placeholder="ID del producto"
+required>
+
+<button>Eliminar</button>
+
+</form>
+
+<hr>
+
+<ul id="productList"></ul>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/js/realtime.js"></script>
